@@ -1,0 +1,5 @@
+## Interface: 70300
+## Title: Balance Helper
+## Notes: Помощник ротации Баланс Друида (WoW Legion 7.3.5)
+## Version: 1.0
+## Author: kenon64
